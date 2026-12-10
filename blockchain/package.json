@@ -1,0 +1,22 @@
+{
+  "name": "fl-mailbox",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "hardhat compile",
+    "clean": "hardhat clean",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:anvil": "hardhat run scripts/deploy.js --network anvil",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "verify": "hardhat verify",
+    "verify:agg-root": "hardhat run scripts/verify_agg_root.js --network hardhat",
+    "deploy:attestor": "hardhat run scripts/deploy_attestor.js --network hardhat",
+    "attest:digest": "hardhat run scripts/attest_digest.js --network hardhat",
+    "smoke:attest": "hardhat run scripts/smoke_attest.js --network hardhat"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^16.6.1",
+    "hardhat": "^2.26.3"
+  }
+}

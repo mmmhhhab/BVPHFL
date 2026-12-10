@@ -1,0 +1,12 @@
+{
+  "min": 4096,
+  "max": 4096,
+  "input_scale": 4096,
+  "log_scale": 4096,
+  "entries": [
+    {
+      "input": 4096,
+      "log": 0
+    }
+  ]
+}

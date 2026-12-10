@@ -1,0 +1,89 @@
+[package]
+name = "proxyzk"
+version = "2.0.0"
+edition = "2021"
+
+[[bin]]
+name = "proxyzk"
+path = "src/main.rs"
+
+[lib]
+name = "proxyzk"
+path = "src/lib.rs"
+
+[dependencies]
+halo2_proofs = { git = "https://github.com/privacy-scaling-explorations/halo2.git", rev = "198e9ae30d322cd0ad003b6955f91ec095b1490d", features = ["dev-graph", "derive_serde"] }
+halo2_middleware = { git = "https://github.com/privacy-scaling-explorations/halo2.git", rev = "198e9ae30d322cd0ad003b6955f91ec095b1490d" }
+halo2_backend = { git = "https://github.com/privacy-scaling-explorations/halo2.git", rev = "198e9ae30d322cd0ad003b6955f91ec095b1490d", optional = true, default-features = false }
+halo2curves = "0.7"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+clap = { version = "4.0", features = ["derive"] }
+sha2 = "0.10"
+sha3 = "0.10"
+rand = "0.8"
+k256 = { version = "0.13", features = ["ecdsa"] }
+hex = "0.4"
+base64 = "0.21"
+log = "0.4"
+env_logger = "0.11"
+thiserror = "1.0"
+anyhow = "1.0"
+rayon = "1.7"
+bincode = "1.3"
+glob = "0.3"
+onnx = { version = "0.1.0", optional = true }
+protobuf = "1.7"
+once_cell = "1.19"
+half = "2.3"
+icicle-bn254 = { path = "crates/icicle-bn254", optional = true }
+icicle-core = { path = "crates/icicle-core", optional = true }
+icicle-runtime = { path = "crates/icicle-runtime", optional = true }
+icicle-hash = { path = "crates/icicle-hash", optional = true }
+poseidon = { path = "crates/poseidon" }
+snark-verifier-sdk = { path = "crates/snark-verifier-sdk", optional = true, default-features = true }
+snark-verifier = { path = "crates/snark-verifier", optional = true, default-features = false, features = ["system_halo2"] }
+halo2_wrong_ecc = { path = "crates/halo2wrong/ecc", package = "ecc", optional = true }
+## Optional KZG dependencies (rust-kzg)
+## Enable with feature `with_rust_kzg`
+kzg = { git = "https://github.com/grandinetech/rust-kzg.git", package = "rust-kzg-blst", optional = true }
+kzg_traits = { git = "https://github.com/grandinetech/rust-kzg.git", package = "kzg", optional = true }
+nova-snark = "0.41.0"
+
+[features]
+default = ["onnx_support"]
+# Turn on to use rust-kzg implementations inside kzg/ module
+with_rust_kzg = ["kzg", "kzg_traits"]
+onnx_support = ["onnx"]
+gpu_icicle = ["icicle-bn254", "icicle-core", "icicle-runtime", "icicle-hash"]
+gpu_icicle_fft = ["gpu_icicle", "dep:halo2_backend", "halo2_backend/icicle_fft"]
+poseidon_transcript = []
+# Deprecated alias (historical name used during P2 experiments)
+kzg_in_circuit = ["poseidon_transcript"]
+keccak_transcript = ["dep:halo2_backend"]
+# Placeholder feature: on-chain SNARK verification/export needs a compatible snark-verifier stack.
+# On-chain SNARK verification/export (snark-verifier stack).
+onchain_evm = ["dep:snark-verifier-sdk"]
+# Backwards-compat alias (historical feature name).
+onchain_evm_snark_verifier = ["onchain_evm"]
+# Full recursive SNARK aggregation/verification (in-circuit aggregation of leaf SNARKs).
+recursive_snark = ["dep:snark-verifier-sdk", "dep:snark-verifier", "dep:halo2_wrong_ecc"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+# Some environments (notably with `lld` + fat LTO) may fail to link due to
+# "inline assembly requires more registers than available" coming from asm-heavy deps.
+# Use this profile for release builds that must be reliable across toolchains.
+[profile.release-no-lto]
+inherits = "release"
+lto = false
+codegen-units = 16
+
+[dev-dependencies]
+tempfile = "3.10"
+
+[patch."https://github.com/privacy-scaling-explorations/halo2.git"]
+halo2_backend = { path = "crates/halo2_backend" }

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "dataset": "fed_ninfea_4c",
+  "source_dataset": "NInFEA",
+  "n_centers": 1,
+  "centers": [
+    {
+      "center_id": 0,
+      "center_name": "ninfea"
+    }
+  ],
+  "n_clients": 4,
+  "clients": [
+    {
+      "client_id": 0,
+      "center_id": 0,
+      "center_name": "ninfea",
+      "train_npz": "clients/client_00000/train.npz"
+    },
+    {
+      "client_id": 1,
+      "center_id": 0,
+      "center_name": "ninfea",
+      "train_npz": "clients/client_00001/train.npz"
+    },
+    {
+      "client_id": 2,
+      "center_id": 0,
+      "center_name": "ninfea",
+      "train_npz": "clients/client_00002/train.npz"
+    },
+    {
+      "client_id": 3,
+      "center_id": 0,
+      "center_name": "ninfea",
+      "train_npz": "clients/client_00003/train.npz"
+    }
+  ],
+  "num_classes": 2,
+  "class_names": [
+    "non_arrhythmia",
+    "arrhythmia"
+  ],
+  "input_shape": [
+    1,
+    28,
+    28
+  ],
+  "global_test_npz": "global/test.npz",
+  "split": {
+    "seed": 0
+  },
+  "source": {
+    "female_only": true,
+    "task_label_col": "record_arrhythmia",
+    "window_size": 130,
+    "window_step": 65,
+    "channels": 5,
+    "note": "All NInFEA records are maternal/fetal recordings from pregnant women.",
+    "release_note": "This manifest was sanitized for open-source release. Raw subject-level data is not redistributed in this package.",
+    "redistributed_samples": false
+  },
+  "release_redaction": {
+    "subject_names_removed": true,
+    "local_paths_removed": true,
+    "dataset_payload_included": false
+  }
+}

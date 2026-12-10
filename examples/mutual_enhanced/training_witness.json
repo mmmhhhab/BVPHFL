@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "scale_tag": "default",
+  "precision_bits": 8,
+  "weights_before": [0, 0],
+  "weights_after": [0, 0],
+  "gradients": [0, 0],
+  "learning_rate": 1,
+  "layer_params": [
+    {
+      "name": "fc1.weight",
+      "shape": [2, 2],
+      "values": [1, 0, 0, 1],
+      "scale_tag": "default"
+    },
+    {
+      "name": "fc1.bias",
+      "shape": [2],
+      "values": [0, 0],
+      "scale_tag": "default"
+    }
+  ],
+  "activations_final": [],
+  "softmax_outputs": {
+    "student": [2, 3],
+    "teacher": [3, 2],
+    "temperature": 1.0,
+    "log_student": [5, 6],
+    "log_teacher": [6, 5],
+    "log_scale": 1,
+    "batch_size": 1,
+    "num_classes": 2
+  },
+  "labels": {
+    "raw": [0],
+    "quantized": [0]
+  },
+  "mse_loss": {
+    "scaled": 0,
+    "float": 0.0
+  },
+  "kl_loss": {
+    "scaled": 2,
+    "float": 0.125
+  },
+  "scales": {
+    "weights": 1,
+    "activations": 1,
+    "softmax": 1,
+    "loss": 1,
+    "log": 1
+  },
+  "layer_states": [
+    {
+      "name": "fc1",
+      "type": "Linear",
+      "scale_tag": "default",
+      "input_shape": [1, 2],
+      "output_shape": [1, 2],
+      "input": [1, 2],
+      "output": [3, 4]
+    },
+    {
+      "name": "relu1",
+      "type": "ReLU",
+      "scale_tag": "default",
+      "input_shape": [1, 2],
+      "output_shape": [1, 2],
+      "input": [1, 2],
+      "output": [1, 2]
+    }
+  ]
+}

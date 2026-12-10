@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "dataset": "fed_wesad_female_3c",
+  "source_dataset": "WESAD",
+  "n_centers": 1,
+  "centers": [
+    {
+      "center_id": 0,
+      "center_name": "wesad"
+    }
+  ],
+  "n_clients": 3,
+  "clients": [
+    {
+      "client_id": 0,
+      "center_id": 0,
+      "center_name": "wesad",
+      "train_npz": "clients/client_00000/train.npz"
+    },
+    {
+      "client_id": 1,
+      "center_id": 0,
+      "center_name": "wesad",
+      "train_npz": "clients/client_00001/train.npz"
+    },
+    {
+      "client_id": 2,
+      "center_id": 0,
+      "center_name": "wesad",
+      "train_npz": "clients/client_00002/train.npz"
+    }
+  ],
+  "num_classes": 2,
+  "class_names": [
+    "non_stress",
+    "stress"
+  ],
+  "input_shape": [
+    1,
+    28,
+    28
+  ],
+  "global_test_npz": "global/test.npz",
+  "split": {
+    "seed": 0
+  },
+  "source": {
+    "task_label_col": "binary_stress",
+    "window_size": 60,
+    "window_step": 30,
+    "female_only": true,
+    "note": "Supports both exported subject files and official wesad.zip raw structure.",
+    "release_note": "This manifest was sanitized for open-source release. Raw subject-level data is not redistributed in this package.",
+    "redistributed_samples": false
+  },
+  "release_redaction": {
+    "subject_names_removed": true,
+    "local_paths_removed": true,
+    "dataset_payload_included": false
+  }
+}

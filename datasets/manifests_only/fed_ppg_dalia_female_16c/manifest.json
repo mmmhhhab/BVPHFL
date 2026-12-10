@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "dataset": "fed_ppg_dalia_female_16c",
+  "source_dataset": "PPG-DaLiA",
+  "n_centers": 1,
+  "centers": [
+    {
+      "center_id": 0,
+      "center_name": "ppg_dalia"
+    }
+  ],
+  "n_clients": 8,
+  "clients": [
+    {
+      "client_id": 0,
+      "center_id": 0,
+      "center_name": "ppg_dalia",
+      "train_npz": "clients/client_00000/train.npz"
+    },
+    {
+      "client_id": 1,
+      "center_id": 0,
+      "center_name": "ppg_dalia",
+      "train_npz": "clients/client_00001/train.npz"
+    },
+    {
+      "client_id": 2,
+      "center_id": 0,
+      "center_name": "ppg_dalia",
+      "train_npz": "clients/client_00002/train.npz"
+    },
+    {
+      "client_id": 3,
+      "center_id": 0,
+      "center_name": "ppg_dalia",
+      "train_npz": "clients/client_00003/train.npz"
+    },
+    {
+      "client_id": 4,
+      "center_id": 0,
+      "center_name": "ppg_dalia",
+      "train_npz": "clients/client_00004/train.npz"
+    },
+    {
+      "client_id": 5,
+      "center_id": 0,
+      "center_name": "ppg_dalia",
+      "train_npz": "clients/client_00005/train.npz"
+    },
+    {
+      "client_id": 6,
+      "center_id": 0,
+      "center_name": "ppg_dalia",
+      "train_npz": "clients/client_00006/train.npz"
+    },
+    {
+      "client_id": 7,
+      "center_id": 0,
+      "center_name": "ppg_dalia",
+      "train_npz": "clients/client_00007/train.npz"
+    }
+  ],
+  "num_classes": 4,
+  "class_names": [
+    "zone0",
+    "zone1",
+    "zone2",
+    "zone3"
+  ],
+  "input_shape": [
+    1,
+    28,
+    28
+  ],
+  "global_test_npz": "global/test.npz",
+  "split": {
+    "seed": 0
+  },
+  "source": {
+    "task_label_col": "hr_zone",
+    "window_size": 32,
+    "window_step": 16,
+    "female_only": true,
+    "note": "Supports both exported subject files and official ppg_dalia.zip raw structure.",
+    "release_note": "This manifest was sanitized for open-source release. Raw subject-level data is not redistributed in this package.",
+    "redistributed_samples": false
+  },
+  "release_redaction": {
+    "subject_names_removed": true,
+    "local_paths_removed": true,
+    "dataset_payload_included": false
+  }
+}

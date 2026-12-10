@@ -1,0 +1,655 @@
+{
+  "version": 1,
+  "dataset": "fed_maternal_health_50c",
+  "source_dataset": "Maternal Health Risk (UCI 863)",
+  "n_centers": 1,
+  "centers": [
+    {
+      "center_id": 0,
+      "center_name": "maternal_health"
+    }
+  ],
+  "n_clients": 50,
+  "clients": [
+    {
+      "client_id": 0,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00000/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 1,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00001/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 2,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00002/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 3,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00003/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 4,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00004/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 5,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00005/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 6,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00006/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 7,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00007/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 8,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00008/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 9,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00009/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 10,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00010/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 11,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00011/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 12,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00012/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 13,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00013/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 14,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00014/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 15,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00015/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 16,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00016/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 17,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00017/train.npz",
+      "n_samples": 18,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 5
+      }
+    },
+    {
+      "client_id": 18,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00018/train.npz",
+      "n_samples": 17,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 6,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 19,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00019/train.npz",
+      "n_samples": 16,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 20,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00020/train.npz",
+      "n_samples": 16,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 21,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00021/train.npz",
+      "n_samples": 16,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 22,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00022/train.npz",
+      "n_samples": 16,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 23,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00023/train.npz",
+      "n_samples": 16,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 24,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00024/train.npz",
+      "n_samples": 16,
+      "label_hist": {
+        "low_risk": 7,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 25,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00025/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 26,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00026/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 27,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00027/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 28,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00028/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 29,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00029/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 30,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00030/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 31,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00031/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 32,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00032/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 33,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00033/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 34,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00034/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 35,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00035/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 36,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00036/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 37,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00037/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 38,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00038/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 39,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00039/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 40,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00040/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 41,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00041/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 42,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00042/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 43,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00043/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 44,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00044/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 45,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00045/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 46,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00046/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 47,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00047/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 48,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00048/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    },
+    {
+      "client_id": 49,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00049/train.npz",
+      "n_samples": 15,
+      "label_hist": {
+        "low_risk": 6,
+        "mid_risk": 5,
+        "high_risk": 4
+      }
+    }
+  ],
+  "num_classes": 3,
+  "class_names": [
+    "low_risk",
+    "mid_risk",
+    "high_risk"
+  ],
+  "input_shape": [
+    1,
+    1,
+    13
+  ],
+  "global_test_npz": "global/test.npz",
+  "split": {
+    "seed": 0,
+    "test_ratio": 0.2,
+    "split_type": "global_stratified_test + train_stratified_clients"
+  },
+  "source": {
+    "n_rows_total": 1014,
+    "n_rows_train": 812,
+    "n_rows_test": 202,
+    "n_features_raw": 6,
+    "padded_features": 13,
+    "label_mapping": {
+      "low risk": 0,
+      "mid risk": 1,
+      "high risk": 2
+    },
+    "release_note": "This manifest was sanitized for open-source release. Raw subject-level data is not redistributed in this package."
+  },
+  "preprocess": {
+    "numeric_impute": "median",
+    "standardize": "train_mean_std",
+    "layout": "(N,1,1,13)"
+  },
+  "release_redaction": {
+    "subject_names_removed": true,
+    "local_paths_removed": true,
+    "dataset_payload_included": true
+  }
+}

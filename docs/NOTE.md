@@ -1,0 +1,2 @@
+- 推理 witness 已包含 layers/model_input/model_output/查表路径，Rust 可以借助 `utils::inference_witness::InferenceWitness::from_paths` 解析（返回 `ProxyLayer` + 层级依赖）。
+- `ProxyLayer::source_layers` 记录 ONNX 图中每个节点对应的上游层名，便于在 Halo2 电路里引用前一层输出进行复制约束。

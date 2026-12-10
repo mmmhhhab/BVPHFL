@@ -1,0 +1,15 @@
+{
+  "min": 1,
+  "max": 6,
+  "input_scale": 1,
+  "log_scale": 1,
+  "entries": [
+    {"input": 1, "log": 0},
+    {"input": 2, "log": 5},
+    {"input": 3, "log": 6},
+    {"input": 4, "log": 7},
+    {"input": 5, "log": 8},
+    {"input": 6, "log": 9}
+  ],
+  "ranges": []
+}

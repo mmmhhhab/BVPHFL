@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "total_layers": 10,
+  "chunks": [
+    {
+      "stage_index": 0,
+      "layer_start": 0,
+      "layer_end": 1,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 1,
+      "layer_start": 1,
+      "layer_end": 2,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 2,
+      "layer_start": 2,
+      "layer_end": 3,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 3,
+      "layer_start": 3,
+      "layer_end": 4,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 4,
+      "layer_start": 4,
+      "layer_end": 5,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 5,
+      "layer_start": 5,
+      "layer_end": 6,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 6,
+      "layer_start": 6,
+      "layer_end": 7,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 7,
+      "layer_start": 7,
+      "layer_end": 8,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 8,
+      "layer_start": 8,
+      "layer_end": 9,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    },
+    {
+      "stage_index": 9,
+      "layer_start": 9,
+      "layer_end": 10,
+      "patch_index": null,
+      "patch_row": null,
+      "patch_col": null,
+      "patch_region": null,
+      "witness_name": null
+    }
+  ]
+}

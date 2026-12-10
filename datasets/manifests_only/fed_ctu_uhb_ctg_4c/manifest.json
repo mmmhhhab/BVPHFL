@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "dataset": "fed_ctu_uhb_ctg_4c",
+  "source_dataset": "CTU-UHB Intrapartum CTG",
+  "n_centers": 1,
+  "centers": [
+    {
+      "center_id": 0,
+      "center_name": "ctu_uhb_ctg"
+    }
+  ],
+  "n_clients": 4,
+  "clients": [
+    {
+      "client_id": 0,
+      "center_id": 0,
+      "center_name": "ctu_uhb_ctg",
+      "train_npz": "clients/client_00000/train.npz"
+    },
+    {
+      "client_id": 1,
+      "center_id": 0,
+      "center_name": "ctu_uhb_ctg",
+      "train_npz": "clients/client_00001/train.npz"
+    },
+    {
+      "client_id": 2,
+      "center_id": 0,
+      "center_name": "ctu_uhb_ctg",
+      "train_npz": "clients/client_00002/train.npz"
+    },
+    {
+      "client_id": 3,
+      "center_id": 0,
+      "center_name": "ctu_uhb_ctg",
+      "train_npz": "clients/client_00003/train.npz"
+    }
+  ],
+  "num_classes": 2,
+  "class_names": [
+    "normal_pH",
+    "low_pH"
+  ],
+  "input_shape": [
+    1,
+    28,
+    28
+  ],
+  "global_test_npz": "global/test.npz",
+  "split": {
+    "seed": 0,
+    "test_ratio": 0.2,
+    "split_type": "record_stratified"
+  },
+  "source": {
+    "female_only": true,
+    "task_label_col": "pH<7.15",
+    "window_size": 392,
+    "window_step": 196,
+    "n_records_total": 552,
+    "n_records_train": 442,
+    "n_records_test": 110,
+    "label_counts_total": {
+      "normal_pH": 447,
+      "low_pH": 105
+    },
+    "label_counts_train": {
+      "normal_pH": 358,
+      "low_pH": 84
+    },
+    "label_counts_test": {
+      "normal_pH": 89,
+      "low_pH": 21
+    },
+    "note": "Record-level split. Label derived from header umbilical artery pH. Signals use FHR+UC only.",
+    "release_note": "This manifest was sanitized for open-source release. Raw subject-level data is not redistributed in this package.",
+    "redistributed_samples": false
+  },
+  "release_redaction": {
+    "subject_names_removed": true,
+    "local_paths_removed": true,
+    "dataset_payload_included": false
+  }
+}

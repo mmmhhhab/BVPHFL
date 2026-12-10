@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "dataset": "fed_maternal_health_4c",
+  "source_dataset": "Maternal Health Risk (UCI 863)",
+  "n_centers": 1,
+  "centers": [
+    {
+      "center_id": 0,
+      "center_name": "maternal_health"
+    }
+  ],
+  "n_clients": 4,
+  "clients": [
+    {
+      "client_id": 0,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00000/train.npz",
+      "n_samples": 205,
+      "label_hist": {
+        "low_risk": 82,
+        "mid_risk": 68,
+        "high_risk": 55
+      }
+    },
+    {
+      "client_id": 1,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00001/train.npz",
+      "n_samples": 203,
+      "label_hist": {
+        "low_risk": 81,
+        "mid_risk": 67,
+        "high_risk": 55
+      }
+    },
+    {
+      "client_id": 2,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00002/train.npz",
+      "n_samples": 202,
+      "label_hist": {
+        "low_risk": 81,
+        "mid_risk": 67,
+        "high_risk": 54
+      }
+    },
+    {
+      "client_id": 3,
+      "center_id": 0,
+      "center_name": "maternal_health",
+      "train_npz": "clients/client_00003/train.npz",
+      "n_samples": 202,
+      "label_hist": {
+        "low_risk": 81,
+        "mid_risk": 67,
+        "high_risk": 54
+      }
+    }
+  ],
+  "num_classes": 3,
+  "class_names": [
+    "low_risk",
+    "mid_risk",
+    "high_risk"
+  ],
+  "input_shape": [
+    1,
+    1,
+    13
+  ],
+  "global_test_npz": "global/test.npz",
+  "split": {
+    "seed": 0,
+    "test_ratio": 0.2,
+    "split_type": "global_stratified_test + train_stratified_clients"
+  },
+  "source": {
+    "n_rows_total": 1014,
+    "n_rows_train": 812,
+    "n_rows_test": 202,
+    "n_features_raw": 6,
+    "padded_features": 13,
+    "label_mapping": {
+      "low risk": 0,
+      "mid risk": 1,
+      "high risk": 2
+    },
+    "release_note": "This manifest was sanitized for open-source release. Raw subject-level data is not redistributed in this package."
+  },
+  "preprocess": {
+    "numeric_impute": "median",
+    "standardize": "train_mean_std",
+    "layout": "(N,1,1,13)"
+  },
+  "release_redaction": {
+    "subject_names_removed": true,
+    "local_paths_removed": true,
+    "dataset_payload_included": true
+  }
+}

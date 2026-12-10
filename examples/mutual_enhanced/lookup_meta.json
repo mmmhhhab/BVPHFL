@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "scale": 1,
+  "min_input": -4,
+  "max_input": 4,
+  "softmax_lookup": null,
+  "log_lookup": {
+    "min_input": 1,
+    "max_input": 6,
+    "input_scale": 1,
+    "log_scale": 1
+  },
+  "relu_lut": "relu_lut.json",
+  "softmax_lut": null,
+  "log_lut": "log_lut.json",
+  "lut_sources": {
+    "relu": "examples/mutual_enhanced/relu_lut.json",
+    "log": "examples/mutual_enhanced/log_lut.json"
+  }
+}

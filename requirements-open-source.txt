@@ -1,0 +1,19 @@
+# Core Python dependencies
+numpy
+pandas
+torch
+torchvision
+mpi4py
+scikit-learn
+Pillow
+onnx
+onnxruntime
+wfdb
+requests
+
+# Optional for privacy / chain / proof-adjacent workflows
+opacus
+cryptography
+ecdsa
+ipfshttpclient
+pyarrow
