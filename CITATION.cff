@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the BVPHFL paper."
+title: "A Blockchain-Assisted Verifiable and Privacy-Preserving Heterogeneous Federated Learning Framework for Women-Centric Consumer Electronics"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Zichen"
+    orcid: "https://orcid.org/0009-0003-0402-4472"
+repository-code: "https://github.com/mmmhhhab/BVPHFL"
